@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "interactivity-api-demo/todo-plain-js",
+	"version": "0.1.0",
+	"title": "Todo List (Plain JavaScript)",
+	"category": "widgets",
+	"icon": "editor-ul",
+	"description": "Todo list built with plain JavaScript - imperative and complex.",
+	"example": {},
+	"supports": {
+		"html": true
+	},
+	"render": "file:./render.php",
+	"textdomain": "interactivity-api-demo",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js"
+}

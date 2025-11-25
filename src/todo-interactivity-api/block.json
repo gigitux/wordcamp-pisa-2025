@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "interactivity-api-demo/todo-interactivity-api",
+	"version": "0.1.0",
+	"title": "Todo List (Interactivity API)",
+	"category": "widgets",
+	"icon": "yes-alt",
+	"description": "Todo list built with WordPress Interactivity API - declarative and simple.",
+	"example": {},
+	"supports": {
+		"html": true,
+		"interactivity": true
+	},
+	"render": "file:./render.php",
+	"textdomain": "interactivity-api-demo",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScriptModule": "file:./view.js"
+}
